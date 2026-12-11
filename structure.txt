@@ -1,0 +1,30 @@
+1. Features
+Register and manage school buses.
+Add driver details.
+Create and manage bus routes.
+Register students for transportation.
+Assign students to buses and routes.
+Track bus seat availability.
+Search students by name or ID.
+Update transportation assignments.
+Remove student transport registrations.
+Generate bus-wise passenger reports.
+Export student transport records to CSV.
+
+2. Folder Structure
+School_Bus_Tracking_Manager/
+│
+├── main.py
+├── bus_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   └── .gitkeep
+│
+├── exports/
+│   └── .gitkeep
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
